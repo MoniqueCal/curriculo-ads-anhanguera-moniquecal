@@ -1,0 +1,116 @@
+/* ========== RESET ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ========== GLOBAL ========== */
+body {
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background-color: #ffffff;
+  color: #111111;
+  line-height: 1.6;
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* ========== CABEÇALHO ========== */
+header {
+  background-color: #4f6f52; /* verde musgo */
+  color: #ffffff;
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 10px 10px 0 0;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 2.3em;
+  font-weight: 600;
+}
+
+/* ========== FOTO PERFIL ========== */
+.foto-perfil {
+  position: relative;
+  width: 150px;
+  margin: 0 auto 20px;
+}
+
+.foto {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #4f6f52;
+  transition: 0.2s ease;
+}
+
+/* REMOVIDO efeito animação */
+.foto:hover {
+  border-color: #3a523c;
+}
+
+/* ========== SEÇÕES ========== */
+section {
+  background-color: #ffffff;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border-left: 4px solid #4f6f52;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+  color: #4f6f52;
+  margin-bottom: 15px;
+}
+
+section h3 {
+  color: #333333;
+  margin: 10px 0;
+}
+
+/* ========== LISTAS ========== */
+ul {
+  list-style: none;
+}
+
+li {
+  margin-bottom: 8px;
+  position: relative;
+  padding-left: 18px;
+}
+
+li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: #4f6f52;
+}
+
+/* CONTATO */
+section:last-of-type li {
+  display: inline-block;
+  background-color: #f5f7f5;
+  padding: 8px 14px;
+  margin: 5px;
+  border-radius: 6px;
+  font-size: 0.9em;
+  border: 1px solid #dcdcdc;
+}
+
+/* ========== RODAPÉ ========== */
+footer {
+  background-color: #4f6f52;
+  color: #ffffff;
+  text-align: center;
+  padding: 25px;
+  border-radius: 0 0 10px 10px;
+  margin-top: 20px;
+}
+
+footer p {
+  font-size: 0.9em;
+}
